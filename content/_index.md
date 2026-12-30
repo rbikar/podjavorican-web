@@ -6,8 +6,9 @@ featured_image = "/img/home.JPG"        # hero background []
 featured_image_class = "cover bg-center"         # Tachyons classes []
 cover_dimming_class = "bg-black-60"             # optional []
 omit_header_text = true
+extra_pf_img = "/img/podja_pf2027.jpg"
 [params.hero]
-  badge = "Více než 30 let udržujeme tradici na horácku."
+  badge = "Více než 30 let udržujeme tradici na Horácku."
   primary_cta_text = "Vystoupeni"
   primary_cta_href = "#events"
   secondary_cta_text = "O souboru"
