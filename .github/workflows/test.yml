@@ -13,10 +13,11 @@ jobs:
           submodules: true  # for themes/ananke
 
       - name: Setup Hugo
-        uses: peaceiris/actions-hugo@v2
+        uses: peaceiris/actions-hugo@v3
         with:
           hugo-version: '0.173.2'      # pin your version
           extended: true
+          dart-sass-version: '2.30.0'
 
       - name: Build Hugo site
         run: hugo --gc --minify
