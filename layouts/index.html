@@ -1,6 +1,11 @@
 
 {{ define "main" }}
-<div class="min-vh-100 bg-near-white">
+<div class="hero-section min-vh-100 bg-near-white">
+  <section id="extra_top" class="min-vh-100 flex items-center justify-center relative overflow-hidden" 
+  style="background-image: url('{{ .Params.extra_pf_img | relURL }}'); 
+  background-position: center; background-repeat: no-repeat; background-attachment: fixed; background-position: center 80px !important;">
+    
+  </section>
 
   {{ with .Params.hero }}
   {{ $heroImage := $.Params.featured_image }}

@@ -1,5 +1,5 @@
 baseURL = 'https://www.podjavorican.cz/'
-languageCode = 'cs-CZ'
+locale = 'cs-CZ'
 defaultContentLanguage = 'cs'
 title = 'Podjavořičan Telč'
 theme = 'ananke'
@@ -16,10 +16,10 @@ theme = 'ananke'
  #   name = "Aktuality"
  #   url  = "#news"
  #   weight = 10
-  [[menu.main]]
-    name = "Telčský jarmark 2026"
-    url  = "https://jarmark.podjavorican.cz/"
-    weight = 10
+#  [[menu.main]]
+#    name = "Telčský jarmark 2026"
+#    url  = "https://jarmark.podjavorican.cz/"
+#    weight = 10
     
   [[menu.main]]
     name = "O souboru"
