@@ -4,7 +4,15 @@
   <section id="extra_top" class="min-vh-100 flex items-center justify-center relative overflow-hidden" 
   style="background-image: url('{{ .Params.extra_pf_img | relURL }}'); 
   background-position: center; background-repeat: no-repeat; background-attachment: fixed; background-position: center 80px !important;">
-    
+    <style>
+      @media (max-width: 1024px) {
+        #extra_top {
+    background-size: contain !important;
+    background-repeat: no-repeat !important;
+    background-position: center top !important;
+  }
+}
+    </style>
   </section>
 
   {{ with .Params.hero }}
